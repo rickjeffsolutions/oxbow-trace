@@ -1,0 +1,111 @@
+# oxbow-trace .gitignore
+# started from the cookiecutter template then mangled by me at some point -- Rémi
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+# venv — we had three different names floating around, ignore all of them
+.env/
+.venv/
+env/
+venv/
+ENV/
+venv.bak/
+env.bak/
+# Fatima keeps naming hers "oxenv" locally, so:
+oxenv/
+
+# === Testing ===
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# === Survey cache dumps (DO NOT COMMIT THESE, sérieusement) ===
+survey_cache/
+*.survey_dump
+*.parcel_cache
+cache/raw_surveys/
+dump_*.json
+# the big FEMA flood zone export from March — 847MB, never again
+fema_export_*.geojson
+scratch_exports/
+
+# === Secrets / keys / env files ===
+.env
+.env.*
+!.env.example
+secrets.py
+secrets.yaml
+secrets.json
+config/local_settings.py
+# TODO: move everything in credentials/ to vault, ask Dmitri when he's back
+credentials/
+*.pem
+*.key
+*.p12
+
+# === IDE / editor garbage ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.ropeproject/
+.spyderproject.spyproject
+.spyproject
+
+# === Jupyter ===
+.ipynb_checkpoints/
+*.ipynb
+
+# === Logs ===
+*.log
+logs/
+trace_debug_*.txt
+
+# === OS ===
+.DS_Store
+desktop.ini
+ehthumbs.db
+
+# === mypy / type checking ===
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# === local overrides nobody else needs ===
+local_config.py
+dev_notes*.txt
+# meine lokalen Skripte, bitte nicht einchecken
+scripts/personal/
+todo_rémi.md

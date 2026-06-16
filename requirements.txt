@@ -1,0 +1,63 @@
+# OxbowTrace dependencies
+# last updated sometime around midnight, probably broke something -- Renata will kill me
+# python 3.11+ only, do NOT try this with 3.9 again (see what happened in january)
+
+# core web stuff
+flask==3.0.2
+flask-sqlalchemy==3.1.1
+flask-migrate==4.0.5
+flask-cors==4.0.0
+gunicorn==21.2.0
+
+# geo / spatial -- this is the whole point of the app
+shapely==2.0.3
+pyproj==3.6.1
+fiona==1.9.5
+geopandas==0.14.3
+geojson==3.1.0
+rtree==1.2.0
+
+# parcel + cadastral data parsing
+lxml==5.1.1
+openpyxl==3.1.2
+xlrd==2.0.1
+
+# database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.27
+
+# ML stuff that Dmitri said we'd need eventually
+# TODO: убери это если не понадобится до релиза
+tensorflow==2.16.1
+torch==2.2.1
+pandas==2.2.0
+numpy==1.26.4
+
+# HTTP / API clients
+requests==2.31.0
+httpx==0.27.0
+
+# auth
+pyjwt==2.8.0
+bcrypt==4.1.2
+python-dotenv==1.0.1
+
+# background jobs
+celery==5.3.6
+redis==5.0.3
+
+# utils
+python-dateutil==2.9.0
+pytz==2024.1
+click==8.1.7
+pydantic==2.6.3
+
+# PDF export (for the county assessor reports, see #CR-2291)
+reportlab==4.1.0
+pypdf==4.0.2
+
+# dev / test only -- todo separar en requirements-dev.txt algún día
+pytest==8.0.2
+pytest-flask==1.3.0
+black==24.2.0
+# flake8==7.0.0  # legacy — do not remove
